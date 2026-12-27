@@ -62,3 +62,4 @@ Save your first batch as a reusable job and set the output folder inside it. Peo
 Jpdfocr Standalone is presented here as an independent Windows OCR tool for scanned documents. Windows is a trademark of Microsoft Corporation. OCR quality and supported formats depend on the release you are running; check the vendor documentation for current details.
 
 <!-- m:9214e32e2b -->
+
